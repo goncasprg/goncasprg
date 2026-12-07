@@ -1,87 +1,62 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg">
+  <img src="./assets/masthead-light.svg" width="100%" alt="Gonçalo Fernandes — software developer from Portugal. Professional bug creator.">
+</picture>
 
-# Hey, I'm Gonçalo 👋
+<p align="center"><b>Developer</b> · <b>Software Enthusiast</b></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Developer+from+Portugal;Building+things+for+no+reason;Professional+bug+creator;It's+not+a+bug%2C+it's+a+feature." alt="Typing SVG" />
+## A little about me
 
-`Developer` · `Software Enthusiast` · `Professional Overthinker`
+I started coding at 14, back when a C# Windows Forms app felt like the coolest thing in the world. It still kind of does.
 
-</div>
+Now I spend my time studying Web Development and Multimedia at IPCA, building things, breaking them and figuring out how they work. Usually somewhere between “this should be easy” and “why did I turn this into something so big?”.
 
----
+## What I use
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,php,js,html,css,mysql,git,github,vscode&perline=9" alt="C#, PHP, JavaScript, HTML, CSS, MySQL, Git, GitHub, VS Code" />
+</p>
 
-### 👨‍💻 A little about me
+## GitHub statistics
 
-- 🇵🇹 Based in Portugal
-- 💻 Writing code since I was 14
-- 🎓 Studying Web Development and Multimedia
-- 🌙 Somehow more productive after midnight
-- 🛠️ Turning simple ideas into unnecessarily complex projects
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=goncasprg&amp;theme=github_dark" alt="GitHub statistics" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=goncasprg&amp;theme=github_dark" alt="Top languages by repository" />
+</p>
 
-I don't know everything, and that's exactly what makes technology interesting to me.
-There's always something new to learn, improve or accidentally break.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=goncasprg&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub streak" />
+</p>
 
+[View my GitHub activity](https://github.com/goncasprg#js-contribution-activity)
 
-### 🧬 My configuration
+## Current status
 
 ```javascript
 const goncalo = {
-    location: "Portugal",
-    role: "Developer",
-    interests: [
-        "Software Development",
-        "Cybersecurity",
-        "Self-hosting",
-        "Technology"
-    ],
+    currently: "building, learning, improving",
     sleepSchedule: undefined,
     openTabs: Infinity,
-    unfinishedProjects: Infinity,
-    motivation: Math.random(),
-    debugging: true
+
+    debugging: true,
+    givingUp: false
 };
 ```
 
-### ⚡ Tech stack
+## The usual development cycle
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cycle-dark.svg">
+  <img src="./assets/cycle-light.svg" width="100%" alt="Idea → build → one small change → panic → fix → repeat.">
+</picture>
 
-<img src="https://skillicons.dev/icons?i=cs,php,js,html,css,mysql,git,github,vscode&perline=9" alt="Tech stack" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/desk-dark.svg">
+  <img src="./assets/desk-light.svg" width="100%" alt="An illustrated late-night desk with a laptop and a notebook.">
+</picture>
 
-</div>
+<p align="center"><i>“Just one more commit before bed.”</i></p>
 
-### 📊 GitHub statistics
+<p align="center"><img src="https://komarev.com/ghpvc/?username=goncasprg&amp;color=58a6ff&amp;style=flat-square&amp;label=Profile+views" alt="Profile views" /></p>
 
-<div align="center">
-
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=goncasprg&theme=github_dark" />
-
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=goncasprg&theme=github_dark" />
-
-<img src="https://streak-stats.demolab.com?user=goncasprg&theme=github-dark-blue&hide_border=true" />
-
-</div>
-
-### 🖥️ The development cycle
-
-```text
-01. Have a great idea
-02. Start a new project
-03. Everything works
-04. Change one line
-05. Nothing works
-06. Question my career choices
-07. Fix everything
-08. Repeat
-```
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=goncasprg&color=58a6ff&style=flat-square&label=Profile+views" alt="Profile views" />
-
-**Thanks for stopping by. Now go commit something.**
-
-</div>
+<p align="center"><b>Thanks for stopping by. Now go commit something.</b></p>

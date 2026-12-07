@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+<title id="title">Gonçalo Fernandes</title><desc id="desc">Software developer from Portugal, with a little hand-drawn bug and a joke about sleep.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="3" y="23" fill="#57606a" font-size="13" font-weight="bold" letter-spacing="2.5">PORTUGAL / SOFTWARE DEVELOPMENT</text>
+  <text x="0" y="100" fill="#24292f" font-size="79" font-weight="bold" letter-spacing="-4">Gonçalo</text>
+  <text x="0" y="173" fill="#24292f" font-size="79" font-weight="bold" letter-spacing="-4">Fernandes<tspan fill="#1558c0">.</tspan></text>
+  <text x="4" y="204" fill="#57606a" font-size="15">Developer. Software enthusiast.</text>
+</g>
+<!-- A small margin doodle, drawn with open strokes rather than a card. -->
+<g transform="translate(697 42) rotate(-12 56 56)" stroke="#1558c0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M38 40 C20 49 18 76 31 93 C42 109 69 110 83 92 C96 76 92 48 73 40 C62 34 49 34 38 40Z"/>
+  <path d="M39 39 C34 27 44 14 55 15 C67 13 77 25 72 39 M47 17 L39 5 M64 17 L74 6"/>
+  <path d="M55 39 C54 59 59 84 54 105 M28 52 L13 43 L6 49 M23 71 L8 70 L2 81 M31 91 L18 104 L10 102 M83 52 L99 42 L105 49 M89 71 L106 69 L111 80 M82 91 L95 104 L103 100"/>
+  <path d="M42 57 l6 -2 M67 68 l7 1 M41 84 l6 2" stroke-width="2.3"/>
+  <path d="M108 12 l7 -8 M118 23 l10 -2 M102 5 l1 -9" stroke-width="2.2"/>
+</g>
+<path d="M662 152 C674 137 694 131 710 125 M700 123 L711 125 L707 136" fill="none" stroke="#1558c0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" fill="#1558c0">
+  <text x="654" y="174" transform="rotate(-3 654 174)">professional bug creator</text>
+  <text x="680" y="197" transform="rotate(-3 680 197)" font-size="14">(not an official title)</text>
+</g>
+<path d="M2 218 H898" stroke="#d0d7de" stroke-width="1"/>
+</svg>
